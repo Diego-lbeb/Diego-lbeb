@@ -17,15 +17,6 @@ Atualmente, foco em construir aplicações escaláveis, automações eficientes 
 
 ---
 
-### 📈 Estatísticas do GitHub
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Diego-lbeb&show_icons=true&theme=dark&include_all_commits=true" alt="Estatísticas do GitHub" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diego-lbeb&layout=compact&theme=dark" alt="Linguagens Mais Usadas" height="150" />
-</p>
-
----
-
 ### 📫 Como me encontrar
 
 *   **LinkedIn:** [Diego Oliveira](linkedin.com/in/diego-oliveira-05743122)
